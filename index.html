@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Survey Form - CSS Project</title>
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Qwigley&family=Sixtyfour+Convergence&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <div class="main-wrapper">
+        <form action="#" method="post">
+
+          
+            <div class="top-banner">
+                <h1><span class="big-initial">C</span>SS &nbsp; <span class="big-initial">P</span>ROJECT</h1>
+            </div>
+
+      
+            <div class="user-info-bar">
+                <div class="inline-field">
+                    <label for="Name">Name :</label>
+                    <input type="text" name="user_name" id="Name">
+                </div>
+
+                <div class="inline-field">
+                    <label for="Major">Major :</label>
+                    <input type="text" name="user_major" id="Major">
+                </div>
+
+                <button type="button" class="btn-info">Submit your Information</button>
+            </div>
+
+        
+            <div class="title-banner">
+                <h2 class="survey-title">
+                    <span class="drop-cap">S</span>urvey &nbsp;&nbsp; <span class="drop-cap">F</span>orm
+                </h2>
+                <p class="subtitle">
+                    Please fill this form as best as you can! Following all the CSS rules. Thank you so much. GBU as always.
+                </p>
+            </div>
+
+       
+            <div class="form-body">
+
+              
+                <fieldset class="fieldset-details">
+                    <legend class="legend-details">Your Details:</legend>
+
+                    <div class="form-group">
+                        <label for="Email" class="bold-label">Email :</label>
+                        <input type="email" name="user_email" id="Email">
+                    </div>
+
+                    <div class="form-group">
+                        <span class="bold-label">Gender :</span>
+                        <input id="Female" type="radio" name="Gender" value="f">
+                        <label for="Female" class="option-label">Female</label>
+
+                        <input id="Male" type="radio" name="Gender" value="m">
+                        <label for="Male" class="option-label">Male</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Grade" class="bold-label">Grade :</label>
+                        <select name="Grade" id="Grade">
+                            <option value="Freshman">Freshman</option>
+                            <option value="Sophomore">Sophomore</option>
+                            <option value="Junior">Junior</option>
+                            <option value="Senior">Senior</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+             
+                <fieldset class="fieldset-questions">
+                    <legend class="legend-questions">Questions :</legend>
+
+                    <div class="form-group">
+                        <label for="Semester" class="bold-label">How is your semester going?</label>
+                        <select name="semester_status" id="Semester">
+                            <option value="Best">Best</option>
+                            <option value="Delighted">Delighted</option>
+                            <option value="Very Satisfied">Very Satisfied</option>
+                            <option value="Satisfied">Satisfied</option>
+                            <option value="Slightly Satisfied">Slightly Satisfied</option>
+                            <option value="Unsatisfied">Unsatisfied</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <p class="question-text">What class are you struggling with?</p>
+                        <input id="Web" type="checkbox" name="service" value="Web">
+                        <label for="Web" class="option-label">Web</label>
+
+                        <input id="Python" type="checkbox" name="service" value="Python">
+                        <label for="Python" class="option-label">Python</label>
+
+                        <input id="English" type="checkbox" name="service" value="English">
+                        <label for="English" class="option-label">English</label>
+
+                        <input id="Math" type="checkbox" name="service" value="Math">
+                        <label for="Math" class="option-label">Math</label>
+                    </div>
+
+                    <div class="form-group">
+                        <p class="question-text">What day do you like the most?</p>
+                        <input id="Monday" type="radio" name="day" value="m">
+                        <label for="Monday" class="option-label">Monday</label>
+
+                        <input id="Tuesday" type="radio" name="day" value="tu">
+                        <label for="Tuesday" class="option-label highlight-red">Tuesday</label>
+
+                        <input id="Wednesday" type="radio" name="day" value="w">
+                        <label for="Wednesday" class="option-label highlight-red">Wednesday</label>
+
+                        <input id="Thursday" type="radio" name="day" value="th">
+                        <label for="Thursday" class="option-label">Thursday</label>
+
+                        <input id="Friday" type="radio" name="day" value="f">
+                        <label for="Friday" class="option-label">Friday</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="Comments" class="question-text block-label">Comments</label>
+                        <textarea name="comments" id="Comments" rows="4"></textarea>
+                    </div>
+                </fieldset>
+
+            </div>
+
+            
+            <div class="form-footer">
+                <a href="#top" class="go-top-link">Go to the Top</a>
+                <button type="submit" class="btn-submit">Submit review</button>
+            </div>
+
+        </form>
+    </div>
+
+</body>
+</html>
