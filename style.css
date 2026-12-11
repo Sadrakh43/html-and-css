@@ -251,3 +251,12 @@ textarea {
 .btn-submit:hover {
     background-color: #2e7d32;
 }
+
+.top-banner h1 {
+    font-family: "Sixtyfour Convergence", sans-serif;
+    font-size: 24px;
+    letter-spacing: 2px;
+    display: inline-block;
+    border-bottom: 3px solid red;
+    padding-bottom: 4px;
+}

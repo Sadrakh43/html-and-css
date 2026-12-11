@@ -109,6 +109,7 @@ kotakQuestions.appendChild(teksSemester);
 kotakQuestions.appendChild(teksMatkul);
 
 
+
 function hitungKarakter() {
     let isi = document.getElementById("Comments").value;
     teksKarakter.innerHTML = "Characters typed: " + isi.length;
